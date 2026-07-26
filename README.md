@@ -1,6 +1,6 @@
 # 👋 Hello! I'm Nitai Mahat
 
-🎓 Sophomore at [Augustana College](https://www.augustana.edu/) majoring in **Computer Science & Data Science**  
+🎓 Junior at [Augustana College](https://www.augustana.edu/) majoring in **Computer Science & Data Science**  
 📍 Rock Island, IL  
 📈 GPA: **4.0** | Dean’s List | Passionate about building scalable and intelligent systems  
 
