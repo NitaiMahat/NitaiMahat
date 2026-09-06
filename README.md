@@ -23,7 +23,7 @@ I’m especially interested in:
 ## 🌐 Live Projects
 
 - **Personal Website**  
-  👉 https://nitaimahat.github.io/NitaiPersonalWeb/
+  👉 [https://nitaimahat.github.io/NitaiPersonalWeb/](https://personal-web-nitai.vercel.app/)
 
 - **GUS Marketplace** – Student e-commerce platform for Augustana College  
   👉 https://www.gusmarketplace.com/
